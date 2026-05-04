@@ -1,0 +1,82 @@
+.app-container {
+  max-width: 600px;
+  margin: 50px auto;
+  font-family: sans-serif;
+}
+
+.app-title {
+  text-align: center;
+}
+
+.chat-box {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 20px;
+  height: 400px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #f9f9f9;
+}
+
+.chat-message {
+  padding: 10px 15px;
+  border-radius: 15px;
+  max-width: 70%;
+  word-wrap: break-word;
+}
+
+.user-message {
+  align-self: flex-end;
+  background-color: #007bff;
+  color: white;
+}
+
+.bot-message {
+  align-self: flex-start;
+  background-color: #e0e0e0;
+  color: black;
+}
+
+.loading-message {
+  align-self: flex-start;
+  background-color: #e0e0e0;
+  color: black;
+  padding: 10px 15px;
+  border-radius: 15px;
+  max-width: 70%;
+  font-style: italic;
+}
+
+.input-area {
+  display: flex;
+  margin-top: 10px;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.chat-button {
+  padding: 10px 20px;
+  border-radius: 4px;
+  border: none;
+  color: white;
+  font-size: 16px;
+}
+
+.chat-button:enabled {
+  background-color: #007bff;
+  cursor: pointer;
+}
+
+.chat-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
